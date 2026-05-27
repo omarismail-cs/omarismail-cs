@@ -10,11 +10,8 @@ I am a third-year Computer Science student at Carleton University, specializing 
     An AI-powered browser extension that scans social media feeds to detect and block spoilers in real-time.
 *   **[Padestrian](https://github.com/omarismail-cs/Padestrian) (Geospatial Tool)**
     An apartment-hunting application that maps walking distances to transit and grocery stores to help users find practical, car-free housing.
-*   **Marvel Alignment Predictor**
+*   **[Marvel Alignment Predictor](https://github.com/omarismail-cs/marvel-character-predictor)**
     A machine learning model that analyzes Wikipedia biographies to predict whether a comic character is a hero or a villain.
-*   **Concurrent Systems Simulation**
-    A multithreaded simulation built in C designed to execute complex system tasks efficiently and safely.
-
 ---
 
 ## Technical Skills
@@ -29,6 +26,7 @@ I am a third-year Computer Science student at Carleton University, specializing 
 
 *   **Carleton University:** Bachelor of Computer Science, AI & Machine Learning (Expected April 2029)
 *   **Academic Standing:** 3rd Year 
+
 ---
 
 ## Contact
