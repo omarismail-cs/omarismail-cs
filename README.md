@@ -1,6 +1,17 @@
 # Hi, I'm Omar
 
-I study computer science (AI and machine learning) at Carleton University and I'm a cloud software intern at **Wind River** in Ottawa. There I work on [StarlingX](https://www.starlingx.io), an open-source platform that runs Kubernetes on edge servers.
+I'm a software developer in Ottawa.
+
+<table>
+  <tr>
+    <td width="82"><a href="https://www.windriver.com"><img src="./images/wind-river.png" width="56" alt="Wind River logo" /></a></td>
+    <td><strong>Wind River</strong> · Cloud software engineering intern<br />I work on <a href="https://www.starlingx.io">StarlingX</a>, an open-source platform that runs Kubernetes on edge servers.</td>
+  </tr>
+  <tr>
+    <td width="82"><a href="https://carleton.ca"><img src="./images/carleton.png" width="56" alt="Carleton University logo" /></a></td>
+    <td><strong>Carleton University</strong> · Computer science student<br />AI and machine learning stream.</td>
+  </tr>
+</table>
 
 [Website](https://omarismail.ca) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/omar-ismail-cs/) &nbsp;·&nbsp; [Email](mailto:omartamerismail1@gmail.com)
 
