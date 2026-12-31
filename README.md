@@ -17,8 +17,8 @@ I study computer science (AI and machine learning) at Carleton University and I'
     <td width="50%" valign="top">
       <a href="https://padestrian.vercel.app"><img src="./images/padestrian.png" alt="A map of Ottawa rentals, coloured by what is within walking distance" /></a>
       <h3><a href="https://github.com/omarismail-cs/padestrian">padestrian</a></h3>
-      <p>Apartment hunting in Ottawa without a car. It maps rentals and shows which ones are a real walk from groceries and transit. <a href="https://padestrian.vercel.app">Try it</a></p>
-      <sub>TypeScript · Next.js · Python · PostgreSQL<br />Map © Mapbox © OpenStreetMap</sub>
+      <p>Apartment hunting in Ottawa without a car. It maps rentals and shows which ones are a real walk from groceries and transit.</p>
+      <sub><a href="https://padestrian.vercel.app">Live app</a> · TypeScript · Next.js · Python · PostgreSQL<br />Map © Mapbox © OpenStreetMap</sub>
     </td>
   </tr>
   <tr>
@@ -31,8 +31,8 @@ I study computer science (AI and machine learning) at Carleton University and I'
     <td width="50%" valign="top">
       <a href="https://www.youtube.com/watch?v=rVRsBDbZ0IM"><img src="./images/vocular.png" alt="Vocular remembering a backpack left on an office chair" /></a>
       <h3><a href="https://github.com/omarismail-cs/vocular">Vocular</a></h3>
-      <p>Helps visually impaired people avoid obstacles and find their things by voice. Built with two teammates at cuHacking. <a href="https://devpost.com/software/vocular">Devpost</a></p>
-      <sub>React · FastAPI · TensorFlow Lite · QNX</sub>
+      <p>Helps visually impaired people avoid obstacles and find their things by voice. Built with two teammates at cuHacking.</p>
+      <sub><a href="https://devpost.com/software/vocular">Devpost</a> · React · FastAPI · TensorFlow Lite · QNX</sub>
     </td>
   </tr>
 </table>
