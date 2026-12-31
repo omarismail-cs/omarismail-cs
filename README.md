@@ -52,14 +52,11 @@ I'm a software developer in Ottawa.
 
 I have 8 patches merged into StarlingX's test framework ([see them in code review](https://review.opendev.org/q/owner:39427+status:merged)):
 
-- [Passwords out of logs](https://github.com/starlingx/test/commit/11927f993b1c6a49567ae27c18e2b065c95883c8): hides secrets in test logs and keeps passwords off the command line
-- [Any SR-IOV network](https://github.com/starlingx/test/commit/0c4a65f30819eaad0608a37f3a092a2ab6eea6b9): reads network names from Kubernetes instead of a fixed list
-- [Helm test cleanup](https://github.com/starlingx/test/commit/006cfbc4f4607a3c2adbbcc3d033dd7b4a7d348f): one failed run no longer affects the next
-- [Forced reboot](https://github.com/starlingx/test/commit/9fcf443c55324e9c7f0a5316ce53fc3b2aee69e6): the reboot test takes the server down at once instead of waiting minutes
-- [Real restart times](https://github.com/starlingx/test/commit/8b96bc070f613f83e238e3c51cdf22a273346c41): measures recovery only after the server has really restarted
-- [Standalone analytics](https://github.com/starlingx/test/commit/a727ef37a76565f9e2b56dabf4cc4256c78f1afa): analytics setup also works without a distributed cloud
-- [Smaller VDU setup](https://github.com/starlingx/test/commit/8a925008826f0d0d032228167b0adcd3cc641661): installs only what the test needs by default
-- [Longer VDU download](https://github.com/starlingx/test/commit/a4311a978afed03b15d82ede3b56f2a903a818ef): a 5 GB download no longer gets cut off halfway
+- **[Passwords out of logs](https://github.com/starlingx/test/commit/11927f993b1c6a49567ae27c18e2b065c95883c8):** test logs and command lines could show passwords in plain text. I hid them across the whole framework and added tests.
+- **Reboot times that are real:** a test was measuring recovery before the server had gone down. I [fixed the timing](https://github.com/starlingx/test/commit/8b96bc070f613f83e238e3c51cdf22a273346c41), then [made it simpler and faster](https://github.com/starlingx/test/commit/9fcf443c55324e9c7f0a5316ce53fc3b2aee69e6) with a forced reboot.
+- **[Any SR-IOV network](https://github.com/starlingx/test/commit/0c4a65f30819eaad0608a37f3a092a2ab6eea6b9):** network names now come from Kubernetes instead of a fixed list, so new ones work without code changes.
+
+Also: [Helm test cleanup](https://github.com/starlingx/test/commit/006cfbc4f4607a3c2adbbcc3d033dd7b4a7d348f) · [standalone analytics setup](https://github.com/starlingx/test/commit/a727ef37a76565f9e2b56dabf4cc4256c78f1afa) · [smaller VDU setup](https://github.com/starlingx/test/commit/8a925008826f0d0d032228167b0adcd3cc641661) · [longer VDU download](https://github.com/starlingx/test/commit/a4311a978afed03b15d82ede3b56f2a903a818ef)
 
 ## Up next
 
